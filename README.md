@@ -24,6 +24,7 @@ Languages spoken:	English, Portuguese, Spanish
 ##
 (https://najufs.github.io/datascience_portfolio/projects/Project2.html)
 
+(./projects/Project2.html)
 
 
 (https://najufs.github.io/datascience_portfolio/projects/file:///Users/anadossantos/Desktop/projects/project1%20.html)

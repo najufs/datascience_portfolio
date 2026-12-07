@@ -21,6 +21,5 @@ Tools:	R Markdown, Jupyter, Excel, Git & GitHub
 Business:	Marketing analytics, HubSpot, campaign planning
 Languages spoken:	English, Portuguese, Spanish
 
-##
-[Project 2](https://najufs.github.io/datascience_portfolio/projects/Project2.html)
+
 

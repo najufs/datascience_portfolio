@@ -22,4 +22,4 @@ Business:	Marketing analytics, HubSpot, campaign planning
 Languages spoken:	English, Portuguese, Spanish
 
 ##
-
+(https://najufs.github.io/datascience_portfolio/projects/project1)
